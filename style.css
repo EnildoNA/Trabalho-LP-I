@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+}
+
+.cartao{
+    background-color: #f7f6e7;
+    border: 2px solid #000000;
+    border-radius: 8px;  
+    padding: 24px 32px;
+}
+
+h1{
+    margin-bottom: 16px;
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin-top: 4px;
+    margin-bottom: 24px;
+    padding: 12px 32px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 32px;
+    border-radius: 8px;
+    border: 1px solid black;
+    color: #fff;
+    background-color: rgb(209, 57, 108);
+}
+
+button:hover{
+    background-color: rgb(194, 47, 96);
+    cursor: pointer;
+}
