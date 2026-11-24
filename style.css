@@ -22,25 +22,28 @@ body{
     box-shadow: 12px 12px rgba(0, 0, 0, 1);
 }
 
-h1{
-    margin-bottom: 16px;
-}
-
 #formulario{
     display: flex;
     flex-direction: column;
 }
-
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+}
 input {
-    margin-top: 4px;
-    margin-bottom: 24px;
-    padding: 12px 32px;
+    margin-top: 6px;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
     border: 1px solid black;
     border-radius: 8px;
 }
 
 button {
-    padding: 12px 32px;
+    padding: 12px;
+    margin-top: 24px;
+    width: 100%;
     border-radius: 8px;
     border: 1px solid black;
     color: #fff;
@@ -50,4 +53,9 @@ button {
 button:hover{
     background-color: rgb(194, 47, 96);
     cursor: pointer;
+}
+
+#erroValor, #erroVencimento{
+    margin-top: 4px;
+    color: #ff0000;
 }
