@@ -5,7 +5,8 @@
 }
 
 body{
-    height: 100vh;
+    min-height: 100dvh;
+    padding: 16px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,11 +16,14 @@ body{
 }
 
 .cartao{
+    display: flex;
+    flex-direction: column;
     background-color: #f7f6e7;
     border: 2px solid #000000;
     border-radius: 8px;  
     padding: 24px 32px;
-    box-shadow: 12px 12px rgba(0, 0, 0, 1);
+    gap: 0.5rem;
+    box-shadow: 12px 12px #000000;
 }
 
 #formulario{
@@ -36,26 +40,53 @@ input {
     width: 100%;
     font-size: 16px;
     padding: 10px;
-    border: 1px solid black;
+    border: 1px solid #000000;
     border-radius: 8px;
 }
 
 button {
     padding: 12px;
     margin-top: 24px;
+    font-weight: 700;
+    font-size: 1.2rem;
     width: 100%;
     border-radius: 8px;
-    border: 1px solid black;
+    border: 1px solid #000000;
     color: #fff;
-    background-color: rgb(209, 57, 108);
+    background-color: #d1396c;
 }
 
 button:hover{
-    background-color: rgb(194, 47, 96);
+    background-color: #c22f60;
     cursor: pointer;
+}
+button:active{
+    background-color: #a3224d;
 }
 
 #erroValor, #erroVencimento{
     margin-top: 4px;
-    color: #ff0000;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #b91c48;
+}
+
+.resultado {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 16px;
+    margin-top: 12px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    border: 2px dotted transparent;
+}
+
+.atrasado{
+    background-color: #d695aa;
+    border-color:#82314c;
+}
+
+.em-dia{
+    background-color: #95d6c0;
+    border-color: #318167;
 }
