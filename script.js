@@ -65,7 +65,7 @@ formulario.addEventListener("submit", function(evento){
     if(!valido) return;
     // Sim, se entrar em qualquer uma dessa condições, ele para no return depois
     
-    const vencimento = new Date(textoVencimento + 'T00:00:0000');
+    const vencimento = new Date(textoVencimento + 'T00:00:00');
     const hoje = new Date();
     
     const diasAtraso = calcularDiasDeAtraso(vencimento, hoje);
