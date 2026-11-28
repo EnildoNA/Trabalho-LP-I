@@ -10,7 +10,7 @@ const multaSpan = document.getElementById("multa");
 const statusSpan = document.getElementById("statusPagamento");
 const totalSpan = document.getElementById("totalPagar");
 
-const multa_por_dia = 2;
+const multaPorDia = 2;
 
 function formatarReais(numero){
     return "R$" + numero.toFixed(2).replace(".", ",");
@@ -71,7 +71,7 @@ formulario.addEventListener("submit", function(evento){
     const diasAtraso = calcularDiasDeAtraso(vencimento, hoje);
 
     if(diasAtraso > 0){
-        const multa = diasAtraso * multa_por_dia;
+        const multa = diasAtraso * multaPorDia;
         const total = valor + multa;
 
         valorOriginalSpan.textContent = 'Valor original: ' + formatarReais(valor);
