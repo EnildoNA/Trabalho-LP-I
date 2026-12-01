@@ -23,7 +23,7 @@ const multaPorDia = 2;
 // toFixed(2) deixa o número com 2 casas decimais (150 -> "150.00")
 // replace troca o ponto pela vírgula, no padrão brasileiro ("150,00")
 function formatarReais(numero) {
-    return "R$" + numero.toFixed(2).replace(".", ",");
+    return "R$ " + numero.toFixed(2).replace(".", ",");
 }
 
 // Recebe duas datas e devolve quantos dias se passaram do
